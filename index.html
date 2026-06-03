@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="logic.js" defer></script>
+    <link id = "change_style" rel="stylesheet" href="style-dark.css">
+    <link rel="icon" href="images/favicon-32x32.png">
+    <title>Document</title>
+</head>
+<body id = "page"> 
+    <div id = "grid1-container">  <!--//grid1-container display : grid;-->
+        <div id = "title1-container"> <!--//title1-container display : flex; flex-direction: row-->
+             <img id ="img-logo" src="images/logo_dark.png" alt="">
+             <h4 id = "text1-h">Extensions</h4>
+             <img id="img-sun" src="images/icon-sun.svg" alt="">
+        </div>
+        <div id = "title2-container">  <!--//title2-container display : flex; flex-direction: row-->
+        <h4 id = "text2-h">Extensions List</h4>
+        <button id = "btn-all">All</button>
+        <button id = "btn-active">Active</button>
+        <button id = "btn-inactive">inActive</button>
+        </div>
+    </div>
+    <div id = "grid2-container"> <!--//grid2-container display : grid;-->
+        
+        <div id = "devlens"> <!--divlens display : flex; flex-direction : column-->
+            <div id = "devlens-1-container"><!--divlens display : flex; flex-direction : row-->
+            <div id = "devlens-img-container"> <!--divlens display : inline-block;-->
+                <img src="images/logo-devlens.svg" alt="">
+            </div>
+            <div id ="devlens-text-container">  <!--divlens display : flex; flex-direction : column-->
+                <h5 id = "devlens-text1">DevLens</h5>
+                <h5 id = "devlens-text2">Quickly inspect page layouts and visualize element boundaries.</h5>
+            </div>
+        </div>
+        <div id = "devlens-2-container"> <!--divlens display : flex; flex-direction : row-->
+            <button id = "remove-devlens-btn">Remove</button> 
+            <div id = "switch-devlens">
+                <div id = "slider-devlens"></div>
+            </div>
+        </div>
+        </div>
+
+        <div id = "stylespy"> <!--divlens display : flex; flex-direction : column-->
+            <div id = "stylespy-1-container"><!--divlens display : flex; flex-direction : row-->
+            <div id = "stylespy-img-container"> <!--divlens display : inline-block;-->
+                <img src="images/logo-style-spy.svg" alt="">
+            </div>
+            <div id ="stylespy-text-container">  <!--divlens display : flex; flex-direction : column-->
+                <h5 id = "stylespy-text1">StyleSpy</h5>
+                <h5 id = "stylespy-text2">Instantly analyze and copy CSS from any webpage element.</h5>
+            </div>
+        </div>
+        <div id = "stylespy-2-container"> <!--divlens display : flex; flex-direction : row-->
+            <button id = "remove-stylespy-btn">Remove</button> 
+            <div id = "switch-stylespy">
+                <div id = "slider-stylespy"></div>
+            </div>
+        </div>
+        </div>
+        
+          
+        <div id = "speedboost"> <!--divlens display : flex; flex-direction : column-->
+            <div id = "speedboost-1-container"><!--divlens display : flex; flex-direction : row-->
+            <div id = "speedboost-img-container"> <!--divlens display : inline-block;-->
+                <img src="images/logo-speed-boost.svg" alt="">
+            </div>
+            <div id ="speedboost-text-container">  <!--divlens display : flex; flex-direction : column-->
+                <h5 id = "speedboost-text1">SpeedBoost</h5>
+                <h5 id = "speedboost-text2">Optimizes browser resource usage to accelerate page loading.</h5>
+            </div>
+        </div>
+        <div id = "speedboost-2-container"> <!--divlens display : flex; flex-direction : row-->
+            <button id = "remove-speedboost-btn">Remove</button> 
+            <div id = "switch-speedboost">
+                <div id = "slider-speedboost"></div>
+            </div>
+        </div>
+        </div>
+
+
+        <div id = "jsonwizard"> <!--divlens display : flex; flex-direction : column-->
+            <div id = "jsonwizard-1-container"><!--divlens display : flex; flex-direction : row-->
+            <div id = "jsonwizard-img-container"> <!--divlens display : inline-block;-->
+                <img src="images/logo-json-wizard.svg" alt="">
+            </div>
+            <div id ="jsonwizard-text-container">  <!--divlens display : flex; flex-direction : column-->
+                <h5 id = "jsonwizard-text1">JSONWizard</h5>
+                <h5 id = "jsonwizard-text2">QFormats, validates, and prettifies JSON responses in-browser.</h5>
+            </div>
+        </div>
+        <div id = "jsonwizard-2-container"> <!--divlens display : flex; flex-direction : row-->
+            <button id = "remove-jsonwizard-btn">Remove</button> 
+            <div id = "switch-jsonwizard">
+                <div id = "slider-jsonwizard"></div>
+            </div>
+        </div>
+        </div>
+          
+        
+        
+        <div id = "viewportbuddy"> <!--divlens display : flex; flex-direction : column-->
+            <div id = "viewportbuddy-1-container"><!--divlens display : flex; flex-direction : row-->
+            <div id = "viewportbuddy-img-container"> <!--divlens display : inline-block;-->
+                <img src="images/logo-viewport-buddy.svg" alt="">
+            </div>
+            <div id ="viewportbuddy-text-container">  <!--divlens display : flex; flex-direction : column-->
+                <h5 id = "viewportbuddy-text1">ViewportBuddy</h5>
+                <h5 id = "viewportbuddy-text2">Simulates various screen resolutions directly within the browser.</h5>
+            </div>
+        </div>
+        <div id = "viewportbuddy-2-container"> <!--divlens display : flex; flex-direction : row-->
+            <button id = "remove-viewportbuddy-btn">Remove</button> 
+            <div id = "switch-viewportbuddy">
+                <div id = "slider-viewportbuddy"></div>
+            </div>
+        </div>
+        </div>
+        
+
+
+         <div id = "tabmaster-pro"> <!--divlens display : flex; flex-direction : column-->
+            <div id = "tabmaster-1-container"><!--divlens display : flex; flex-direction : row-->
+            <div id = "tabmaster-img-container"> <!--divlens display : inline-block;-->
+                <img src="images/logo-tab-master-pro.svg" alt="">
+            </div>
+            <div id ="tabmaster-text-container">  <!--divlens display : flex; flex-direction : column-->
+                <h5 id = "tabmaster-text1">TabMaster Pro</h5>
+                <h5 id = "tabmaster-text2">Organizes browser tabs into groups and sessions.</h5>
+            </div>
+        </div>
+        <div id = "tabmaster-2-container"> <!--divlens display : flex; flex-direction : row-->
+            <button id = "remove-tabmaster-btn">Remove</button> 
+            <div id = "switch-tabmaster-pro">
+                <div id = "slider-tabmaster-pro"></div>
+            </div>
+        </div>
+        </div>
+
+
+
+        <div id = "markup-notes"> <!--divlens display : flex; flex-direction : column-->
+            <div id = "markupnotes-1-container"><!--divlens display : flex; flex-direction : row-->
+            <div id = "markupnotes-img-container"> <!--divlens display : inline-block;-->
+                <img src="images/logo-markup-notes.svg" alt="">
+            </div>
+            <div id ="markupnotes-text-container">  <!--divlens display : flex; flex-direction : column-->
+                <h5 id = "markupnotes-text1">Markup Notes</h5>
+                <h5 id = "markupnotes-text2">Enables annotation and notes directly onto webpages for collaborative debugging.</h5>
+            </div>
+        </div>
+        <div id = "markupnotes-2-container"> <!--divlens display : flex; flex-direction : row-->
+            <button id = "remove-markupnotes-btn">Remove</button> 
+            <div id = "switch-markup-notes">
+                <div id = "slider-markup-notes"></div>
+            </div>
+        </div>
+        </div>
+        
+
+
+     <div id = "gridguides"> <!--divlens display : flex; flex-direction : column-->
+            <div id = "gridguides-1-container"><!--divlens display : flex; flex-direction : row-->
+            <div id = "gridguides-img-container"> <!--divlens display : inline-block;-->
+                <img src="images/logo-grid-guides.svg" alt="">
+            </div>
+            <div id ="gridguides-text-container">  <!--divlens display : flex; flex-direction : column-->
+                <h5 id = "gridguides-text1">GridGuides</h5>
+                <h5 id = "gridguides-text2">Overlay customizable grids and alignment guides on any webpage.</h5>
+            </div>
+        </div>
+        <div id = "gridguides-2-container"> <!--divlens display : flex; flex-direction : row-->
+            <button id = "remove-gridguides-btn">Remove</button> 
+            <div id = "switch-gridguides">
+                <div id = "slider-gridguides"></div>
+            </div>
+        </div>
+        </div>
+ 
+  <div id = "palette-picker"> <!--divlens display : flex; flex-direction : column-->
+            <div id = "plattepicker-1-container"><!--divlens display : flex; flex-direction : row-->
+            <div id = "plattepicker-img-container"> <!--divlens display : inline-block;-->
+                <img src="images/logo-palette-picker.svg" alt="">
+            </div>
+            <div id ="plattepicker-text-container">  <!--divlens display : flex; flex-direction : column-->
+                <h5 id = "plattepicker-text1">Palette Picker</h5>
+                <h5 id = "plattepicker-text2">Instantly extracts color palettes from any webpage.</h5>
+            </div>
+        </div>
+        <div id = "plattepicker-2-container"> <!--divlens display : flex; flex-direction : row-->
+            <button id = "remove-plattepicker-btn">Remove</button> 
+            <div id = "switch-palette-picker">
+                <div id = "slider-palette-picker"></div>
+            </div>
+        </div>
+        </div>
+
+
+
+    <div id = "linkchecker"> <!--divlens display : flex; flex-direction : column-->
+            <div id = "linkchecker-1-container"><!--divlens display : flex; flex-direction : row-->
+            <div id = "linkchecker-img-container"> <!--divlens display : inline-block;-->
+                <img src="images/logo-link-checker.svg" alt="">
+            </div>
+            <div id ="linkchecker-text-container">  <!--divlens display : flex; flex-direction : column-->
+                <h5 id = "linkchecker-text1">LinkChecker</h5>
+                <h5 id = "linkchecker-text2"> Scans and highlights broken links on any page.</h5>
+            </div>
+        </div>
+        <div id = "linkchecker-2-container"> <!--divlens display : flex; flex-direction : row-->
+            <button id = "remove-linkchecker-btn">Remove</button> 
+            <div id = "switch-linkchecker">
+                <div id = "slider-linkchecker"></div>
+            </div>
+        </div>
+        </div>
+
+        <div id = "domsnapshot"> <!--divlens display : flex; flex-direction : column-->
+            <div id = "domsnapshot-1-container"><!--divlens display : flex; flex-direction : row-->
+            <div id = "domsnapshot-img-container"> <!--divlens display : inline-block;-->
+                <img src="images/logo-dom-snapshot.svg" alt="">
+            </div>
+            <div id ="domsnapshot-text-container">  <!--divlens display : flex; flex-direction : column-->
+                <h5 id = "domsnapshot-text1">DOM Snapshot</h5>
+                <h5 id = "domsnapshot-text2">Capture and export DOM structures quickly.</h5>
+            </div>
+        </div>
+        <div id = "domsnapshot-2-container"> <!--divlens display : flex; flex-direction : row-->
+            <button id = "remove-domsnapshot-btn">Remove</button> 
+            <div id = "switch-domsnapshot">
+                <div id = "slider-domsnapshot"></div>
+            </div>
+        </div>
+        </div>
+
+         <div id = "consoleplus"> <!--divlens display : flex; flex-direction : column-->
+            <div id = "consoleplus-1-container"><!--divlens display : flex; flex-direction : row-->
+            <div id = "consoleplus-img-container"> <!--divlens display : inline-block;-->
+                <img src="images/logo-console-plus.svg" alt="">
+            </div>
+            <div id ="consoleplus-text-container">  <!--divlens display : flex; flex-direction : column-->
+                <h5 id = "consoleplus-text1">ConsolePlus</h5>
+                <h5 id = "consoleplus-text2">Enhanced developer console with advanced filtering and logging.</h5>
+            </div>
+        </div>
+        <div id = "consoleplus-2-container"> <!--divlens display : flex; flex-direction : row-->
+            <button id = "remove-consoleplus-btn">Remove</button> 
+            <div id = "switch-consoleplus">
+                <div id = "slider-consoleplus"></div>
+            </div>
+        </div>
+        </div>
+
+        </div>
+        
+          </div> 
+</body>
+</html>
